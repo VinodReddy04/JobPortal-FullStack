@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Job Seeker Dashboard</title>
+  <link rel="stylesheet" href="../css/dashboard.css"> <!-- Adjusted path to CSS -->
+</head>
+<body>
+
+  <!-- Navigation bar -->
+  <div class="navbar">
+    <h1>Welcome, Job Seeker</h1>
+  </div>
+
+  <!-- Dashboard Content -->
+  <div class="dashboard">
+    <h2>Dashboard</h2>
+
+    <div class="card-container">
+
+      <!-- 🔽 All Jobs Card -->
+      <div class="card" onclick="window.location.href='all-jobs.html'">
+        <img src="../images/all-jobs.png" alt="All Jobs"> <!-- Corrected image name -->
+        <h3>All Jobs</h3>
+      </div>
+
+      <!-- 🔽 My Applications Card -->
+      <div class="card" onclick="window.location.href='myApplications.html'">
+        <img src="../images/my-applications.png" alt="My Applications"> <!-- Corrected image name -->
+        <h3>My Applications</h3>
+      </div>
+
+      <!-- 🔽 Logout Card -->
+      <div class="card" onclick="window.location.href='../login.html'">
+        <img src="../images/logout.png" alt="Logout">
+        <h3>Logout</h3>
+      </div>
+
+    </div>
+  </div>
+
+</body>
+</html>

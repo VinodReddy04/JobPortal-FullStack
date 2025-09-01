@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Recruiter Dashboard</title>
+  <link rel="stylesheet" href="../css/recruiter-dashboard.css" />
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <div class="navbar">
+    <h1>Welcome, Recruiter</h1>
+  </div>
+
+  <!-- Dashboard Section -->
+  <div class="dashboard">
+    <h2>Dashboard</h2>
+
+    <div class="card-container">
+
+      <!-- 🔽 Post Job -->
+      <div class="card" onclick="window.location.href='post-job.html'">
+        <img src="../assets/undraw_updates_wm27.png" alt="Post a Job" />
+        <h3>Post a Job</h3>
+      </div>
+
+      <!-- 🔽 View Applications -->
+      <div class="card" onclick="window.location.href='view-applicants.html'">
+        <img src="../assets/undraw_search-app_cpm0.png" alt="View Applications" />
+        <h3>View Applicants</h3>
+      </div>
+
+      <!-- 🔽 Logout -->
+      <div class="card" onclick="window.location.href='../login.html'">
+        <img src="../assets/undraw_log-out_2vod.png" alt="Logout" />
+        <h3>Logout</h3>
+      </div>
+
+    </div>
+  </div>
+
+</body>
+</html>
