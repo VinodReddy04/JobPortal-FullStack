@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Job Portal - Home</title>
+  <link rel="stylesheet" href="/home.css" />
+  <link rel="icon" type="image/png" href="/work.png">
+</head>
+<body>
+
+
+<header>
+  <div class="logo">Job Portal</div>
+  <nav>
+    <a href="/index.html">Home</a>
+    <a href="/login.html">Login</a>
+    <a href="/register.html">Register</a>
+    <a href="#">Jobs</a>
+  </nav>
+</header>
+
+
+<section class="hero">
+  <div class="hero-content">
+    <h1>Find Your Dream Job or Hire Top Talent</h1>
+    <p>Connecting job seekers and recruiters on one powerful platform.</p>
+    <a href="/register.html" class="btn">Get Started</a>
+  </div>
+
+  <div class="hero-image">
+    <div class="slider-container">
+      <!-- Updated image paths -->
+      <img src="/home-banner1.jpg" class="slider-image active" alt="Banner 1" />
+      <img src="/home-banner2.jpg" class="slider-image" alt="Banner 2" />
+      <img src="/home-banner3.jpg" class="slider-image" alt="Banner 3" />
+      <img src="/home-banner4.jpg" class="slider-image" alt="Banner 4" />
+
+      <button class="slider-button left" onclick="prevImage()">&#10094;</button>
+      <button class="slider-button right" onclick="nextImage()">&#10095;</button>
+    </div>
+  </div>
+</section>
+
+
+<section class="features">
+  <h2>Why Choose Our Portal?</h2>
+  <div class="feature-cards">
+
+    <div class="card">
+      <img src="/jobseeker.png" alt="Job Seeker" />
+      <h3>Job Seekers</h3>
+      <p>Explore thousands of job opportunities and apply with ease.</p>
+    </div>
+
+    <div class="card">
+      <img src="/recruiter.png" alt="Recruiter" />
+      <h3>Recruiters</h3>
+      <p>Post jobs and find the best candidates effortlessly.</p>
+    </div>
+
+  </div>
+</section>
+
+
+<footer>
+  &copy; 2025 Job Portal. All rights reserved.
+</footer>
+
+<script>
+  const images = document.querySelectorAll('.slider-image');
+  const total = images.length;
+  let index = 0;
+
+  function showImage(i) {
+    images.forEach((img, idx) => {
+      img.classList.toggle('active', idx === i);
+    });
+  }
+
+  function prevImage() {
+    index = (index - 1 + total) % total;
+    showImage(index);
+  }
+
+  function nextImage() {
+    index = (index + 1) % total;
+    showImage(index);
+  }
+
+  showImage(index); // initialize
+  setInterval(nextImage, 4000); // auto-slide
+</script>
+</body>
+</html>

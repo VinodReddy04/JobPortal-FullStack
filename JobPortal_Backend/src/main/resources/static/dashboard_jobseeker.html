@@ -1,0 +1,47 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Job Seeker Dashboard</title>
+  <!-- CSS is in static folder -->
+  <link rel="stylesheet" href="/dashboard.css">
+  <link rel="icon" type="image/png" href="/work.png">
+</head>
+<body>
+
+<!-- Navigation bar -->
+<header class="navbar">
+  <h1>Welcome, Job Seeker</h1>
+</header>
+
+<!-- Dashboard Content -->
+<main class="dashboard">
+  <h2>Your Dashboard</h2>
+  <div class="card-container">
+
+    <!-- All Jobs Card -->
+    <div class="card" onclick="window.location.href='/all-jobs.html'">
+      <img src="/all-jobs.png" alt="All Jobs">
+      <h3>All Jobs</h3>
+    </div>
+
+    <!-- My Applications Card -->
+    <div class="card" onclick="window.location.href='/myApplications.html'">
+      <img src="/my-applications.png" alt="My Applications">
+      <h3>My Applications</h3>
+    </div>
+
+    <!-- Logout Card -->
+    <div class="card" onclick="window.location.href='/login.html'">
+      <img src="/logout.png" alt="Logout">
+      <h3>Logout</h3>
+    </div>
+
+  </div>
+</main>
+
+</body>
+</html>
+

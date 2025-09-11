@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Login - Job Portal</title>
+  <link rel="stylesheet" href="/login.css">
+  <link rel="icon" type="image/png" href="/logi.png">
+</head>
+<body>
+  <div class="login-container">
+    <h2>Job Portal Login</h2>
+    <form id="loginForm">
+      <input type="email" id="email" placeholder="Email" required>
+
+      <div style="position: relative;">
+        <input type="password" id="password" placeholder="Password" required>
+        <span id="togglePassword" 
+              style="position: absolute; right: 10px; top: 50%; transform: translateY(-50%); cursor: pointer; font-size: 12px; color: blue;">
+          Show
+        </span>
+      </div>
+
+      <button type="submit">Login</button>
+
+      <p>Don't have an account? <a href="register.html">Register</a></p>
+    </form>
+
+    <p id="message" style="color: red;"></p>
+  </div>
+
+  <script>
+    const toggle = document.getElementById("togglePassword");
+    const password = document.getElementById("password");
+
+    toggle.addEventListener("click", () => {
+      if (password.type === "password") {
+        password.type = "text";
+        toggle.textContent = "Hide";
+      } else {
+        password.type = "password";
+        toggle.textContent = "Show";
+      }
+    });
+  </script>
+  <script src="/login.js"></script>
+</body>
+</html>
